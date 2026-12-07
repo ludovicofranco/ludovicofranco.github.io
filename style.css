@@ -249,3 +249,6 @@ blockquote.pull{
   margin:10px 0 0; padding:0 0 0 14px; border-left:1px solid var(--hair);
   color:var(--muted); font-size:14.5px; max-width:56ch;
 }
+
+.video{ display:block; width:100%; aspect-ratio:16/9; border:0; margin-top:18px; }
+.h1-sub{ display:block; font-weight:400; color:var(--muted); font-size:.6em; margin-top:6px; }
