@@ -262,3 +262,7 @@ blockquote.pull{
 .works h2 a:hover{ text-decoration:underline; }
 .works p{ margin:0 0 4px; font-size:14.5px; }
 .works .where{ color:var(--muted); }
+
+/* ---------- contact: elenco delle piattaforme ---------- */
+ul.elsewhere > li{ padding:0 0 10px; }
+ul.elsewhere .small{ margin-left:.8em; }
