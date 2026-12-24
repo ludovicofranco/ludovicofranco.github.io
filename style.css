@@ -266,3 +266,6 @@ blockquote.pull{
 /* ---------- contact: piattaforme in fila ---------- */
 p.elsewhere{ margin-top:28px; font-size:14.5px; color:var(--faint); }
 p.elsewhere a{ color:var(--ink); white-space:nowrap; }
+
+/* ---------- research: due foto una sotto l'altra ---------- */
+.side-figure figure + figure{ margin-top:32px; }
