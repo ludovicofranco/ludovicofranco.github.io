@@ -263,6 +263,6 @@ blockquote.pull{
 .works p{ margin:0 0 4px; font-size:14.5px; }
 .works .where{ color:var(--muted); }
 
-/* ---------- contact: elenco delle piattaforme ---------- */
-ul.elsewhere > li{ padding:0 0 10px; }
-ul.elsewhere .small{ margin-left:.8em; }
+/* ---------- contact: piattaforme in fila ---------- */
+p.elsewhere{ margin-top:28px; font-size:14.5px; color:var(--faint); }
+p.elsewhere a{ color:var(--ink); white-space:nowrap; }
